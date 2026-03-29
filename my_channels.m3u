@@ -1,0 +1,33 @@
+#EXTM3U
+
+# BG
+#EXTINF:-1 group-title="BG General",BNT 4
+https://viamotionhsi.netplus.ch/live/eds/bntworld/browser-HLS8/bntworld.m3u8
+#EXTINF:-1 group-title="BG Music",The Voice TV
+https://bss1.neterra.tv/thevoice/thevoice.m3u8
+#EXTINF:-1 group-title="BG Music",City TV
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+
+# SPORTS
+#EXTINF:-1 group-title="Sports",Alkass One
+https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8
+#EXTINF:-1 group-title="Sports",Channel Fight
+https://d15wqvt0xm15k4.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/ChannelFight-DistroTV/266.m3u8?ads.vf=KqVbYyU2qD8
+#EXTINF:-1 group-title="Sports",Charge!
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+
+# NEWS
+#EXTINF:-1 group-title="News",Bloomberg TV Europe
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+
+# KIDS
+#EXTINF:-1 group-title="Kids",Avatar
+https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
+#EXTINF:-1 group-title="Kids",Aghapy Kids
+https://5b622f07944df.streamlock.net/aghapykids.tv/aghapykids2/playlist.m3u8
+#EXTINF:-1 group-title="Kids",ABC Kids
+https://c.mjh.nz/abc-kids.m3u8
+
+# MUSIC
+#EXTINF:-1 group-title="Music",Best of Dance TV
+https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
